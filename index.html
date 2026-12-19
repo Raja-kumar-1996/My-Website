@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Your Name — developer, problem solver and lifelong learner.">
+  <title>Your Name | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-glow glow-one"></div><div class="background-glow glow-two"></div>
+  <header class="site-header">
+    <a class="logo" href="#home"><span class="logo-mark">&lt;/&gt;</span> YourName<span class="dot">.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#education">Education</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      <button class="nav-login" id="openAuth">Login / Register</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</div>
+        <p class="intro">Hello, I'm</p>
+        <h1>Your Name<span class="gradient-text">.</span></h1>
+        <h2>I build <span id="typedText" class="gradient-text">web experiences</span><span class="cursor">|</span></h2>
+        <p class="hero-description">An aspiring software developer passionate about building useful digital experiences, learning new technologies and solving real-world problems.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore My Work <span>↗</span></a>
+          <a class="button secondary" href="assets/resume.pdf" download>Download Resume ↓</a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+          <a href="https://linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+          <a href="mailto:your.email@example.com" aria-label="Email">@</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="profile-card">
+          <div class="profile-top"><span></span><span></span><span></span><small>developer.js</small></div>
+          <div class="code-lines">
+            <p><i>const</i> developer = {</p>
+            <p class="indent">name: <b>'Your Name'</b>,</p>
+            <p class="indent">role: <b>'Software Developer'</b>,</p>
+            <p class="indent">curious: <em>true</em>,</p>
+            <p class="indent">learning: [</p>
+            <p class="indent more"><b>'Java'</b>, <b>'Python'</b>,</p>
+            <p class="indent more"><b>'Web Development'</b></p>
+            <p class="indent">]</p><p>};</p>
+            <p class="code-comment">// Always building. Always learning.</p>
+          </div>
+          <div class="code-symbol">✳</div>
+        </div>
+        <div class="floating-chip chip-one">☕ Java</div><div class="floating-chip chip-two">⌘ GitHub</div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><p class="eyebrow">GET TO KNOW ME</p><h2>About <span class="gradient-text">Me</span></h2><p>A little about my journey and what motivates me.</p></div>
+      <div class="about-grid">
+        <div class="about-panel"><div class="about-icon">✦</div><h3>Curious by nature.<br>Developer by passion.</h3><p>I'm an aspiring developer who enjoys turning ideas into practical projects. I like understanding how things work, writing clean code and continuously improving my technical skills.</p><p>My goal is to contribute to a collaborative team, learn from experienced developers and create software that makes a difference.</p></div>
+        <div class="quick-facts">
+          <div class="fact"><span>01</span><div><b>Problem solver</b><small>I enjoy logical thinking and challenges.</small></div></div>
+          <div class="fact"><span>02</span><div><b>Continuous learner</b><small>Exploring tools and technologies every day.</small></div></div>
+          <div class="fact"><span>03</span><div><b>Team oriented</b><small>Open to feedback and collaboration.</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading"><p class="eyebrow">MY TOOLKIT</p><h2>Skills & <span class="gradient-text">Technologies</span></h2><p>Technologies I work with and continue to develop.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon">☕</div><h3>Java</h3><p>Core Java · OOP · Fundamentals</p><div class="skill-track"><span style="width:70%"></span></div></article>
+        <article class="skill-card"><div class="skill-icon">🐍</div><h3>Python</h3><p>Syntax · Data types · Basics</p><div class="skill-track"><span style="width:55%"></span></div></article>
+        <article class="skill-card"><div class="skill-icon">🌐</div><h3>HTML & CSS</h3><p>Semantic HTML · Responsive layouts</p><div class="skill-track"><span style="width:70%"></span></div></article>
+        <article class="skill-card"><div class="skill-icon">⚡</div><h3>JavaScript</h3><p>DOM · Events · Interactive UI</p><div class="skill-track"><span style="width:50%"></span></div></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Git & GitHub</h3><p>Version control · Repositories</p><div class="skill-track"><span style="width:60%"></span></div></article>
+        <article class="skill-card"><div class="skill-icon">🛠</div><h3>Tools</h3><p>VS Code · Command Prompt</p><div class="skill-track"><span style="width:60%"></span></div></article>
+      </div>
+      <p class="small-note">Edit the skill descriptions and progress bars to reflect your actual proficiency. Avoid overstating your abilities.</p>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading"><p class="eyebrow">MY BACKGROUND</p><h2><span class="gradient-text">Education</span></h2><p>Add your academic journey here.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">YEAR – YEAR</div><h3>Your Degree / Course</h3><h4>Your College or University</h4><p>Relevant coursework, achievements, activities or academic highlights.</p></article>
+        <article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">YEAR – YEAR</div><h3>Intermediate / Higher Secondary</h3><h4>Your College / Institution</h4><p>Stream, subjects, achievements or other relevant details.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-heading"><p class="eyebrow">WHERE I'VE CONTRIBUTED</p><h2>Work <span class="gradient-text">Experience</span></h2><p>Showcase professional experience, internships or practical training.</p></div>
+      <div class="experience-card"><div class="experience-badge">✧</div><div><div class="timeline-date">MONTH YEAR – PRESENT / MONTH YEAR</div><h3>Job Title / Internship Role</h3><h4>Company Name · Location</h4><p>Describe your responsibilities, tools used and measurable contributions. If you are a fresher, replace this section with practical training, volunteering or open-source contributions—or write “Actively seeking my first opportunity.”</p></div></div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading"><p class="eyebrow">THINGS I'VE BUILT</p><h2>Featured <span class="gradient-text">Projects</span></h2><p>Give recruiters a clear view of what you can create.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-art art-one"><span>01</span><b>JAVA</b></div><div class="project-content"><div class="project-meta">JAVA · BEGINNER PROJECT</div><h3>COVID Symptoms Checker</h3><p>A simple Python-based symptom checker that demonstrates input, output and conditional logic.</p><div class="tag-row"><span>Python</span><span>Logic</span></div><a href="https://github.com/" target="_blank" rel="noreferrer">View on GitHub ↗</a></div></article>
+        <article class="project-card"><div class="project-art art-two"><span>02</span><b>WEB</b></div><div class="project-content"><div class="project-meta">FRONTEND · WEB DESIGN</div><h3>Personal Portfolio</h3><p>A responsive personal website featuring projects, skills, education and contact information.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://github.com/" target="_blank" rel="noreferrer">View on GitHub ↗</a></div></article>
+        <article class="project-card"><div class="project-art art-three"><span>03</span><b>IDEA</b></div><div class="project-content"><div class="project-meta">ADD YOUR NEXT PROJECT</div><h3>Your Project Name</h3><p>Explain the problem, your solution, your contribution and the technologies used.</p><div class="tag-row"><span>Technology</span><span>Project</span></div><a href="https://github.com/" target="_blank" rel="noreferrer">View on GitHub ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading"><p class="eyebrow">LET'S CONNECT</p><h2>Have an opportunity? <span class="gradient-text">Let's talk.</span></h2><p>I'm interested in connecting with recruiters, developers and teams.</p></div>
+      <div class="contact-panel"><div><span class="contact-label">EMAIL ME</span><a class="email-link" href="mailto:your.email@example.com">your.email@example.com ↗</a></div><div class="contact-links"><a href="https://linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a></div></div>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#home"><span class="logo-mark">&lt;/&gt;</span> YourName<span class="dot">.</span></a><p>Designed & built with care · <span id="year"></span></p><a href="#home">Back to top ↑</a></footer>
+
+  <div class="modal" id="authModal" aria-hidden="true">
+    <div class="modal-backdrop" id="closeAuthBackdrop"></div>
+    <div class="auth-card" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button class="modal-close" id="closeAuth" aria-label="Close">×</button>
+      <div class="auth-brand"><span class="logo-mark">&lt;/&gt;</span></div>
+      <p class="eyebrow">WELCOME</p><h2 id="authTitle">Welcome back<span class="gradient-text">.</span></h2>
+      <p class="auth-subtitle">This is a front-end demonstration interface.</p>
+      <div class="auth-tabs"><button class="auth-tab selected" data-mode="login">Login</button><button class="auth-tab" data-mode="register">Register</button></div>
+      <form id="authForm">
+        <label id="nameLabel" class="hidden">Your name<input id="authName" type="text" placeholder="Enter your name"></label>
+        <label>Email address<input id="authEmail" type="email" placeholder="you@example.com" required></label>
+        <label>Password<input id="authPassword" type="password" placeholder="At least 6 characters" minlength="6" required></label>
+        <button class="button primary auth-submit" type="submit" id="authSubmit">Login</button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+      <p class="auth-disclaimer">Demo only: do not use a real password. This does not create secure accounts or authenticate users.</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
